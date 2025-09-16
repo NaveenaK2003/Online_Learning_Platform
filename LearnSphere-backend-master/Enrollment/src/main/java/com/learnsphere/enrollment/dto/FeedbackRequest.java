@@ -1,0 +1,13 @@
+package com.learnsphere.enrollment.dto;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+public class FeedbackRequest {
+    private Integer rating;
+    private String feedbackText;
+}
